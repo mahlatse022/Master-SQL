@@ -1,5 +1,8 @@
 USE MyDatabase
 
-SELECT *
-FROM orders
-		
+SELECT
+    first_name,
+    country,
+    score
+FROM customers
+ 		
