@@ -1,8 +1,5 @@
 USE MyDatabase
 
-SELECT
-    first_name,
-    country,
-    score
+SELECT * 
 FROM customers
- 		
+WHERE score !=0
