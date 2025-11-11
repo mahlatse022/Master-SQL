@@ -1,5 +1,5 @@
 USE MyDatabase
 
 SELECT *
-FROM customers
+FROM orders
 		
