@@ -1,5 +1,5 @@
 USE MyDatabase
 
-SELECT * 
+SELECT *
 FROM customers
-WHERE score !=0
+WHERE country = 'Germany'
