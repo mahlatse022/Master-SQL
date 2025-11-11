@@ -5,3 +5,5 @@ SELECT
 	score
 FROM customers
 WHERE country = 'Germany'
+
+
