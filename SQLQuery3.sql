@@ -1,12 +1,9 @@
 USE MyDatabase
 
-/* Retrieve all customer and sort
-the result by the country and by the highest score first
-*/
-
-SELECT *
+--find the total score by country
+SELECT
+country,
+SUM(score) AS total_score
 FROM customers
-ORDER BY 
-	country ASC,
-	score DESC
+GROUP BY country
 
