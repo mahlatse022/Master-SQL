@@ -1,9 +1,9 @@
 USE MyDatabase
 
-SELECT 
-	first_name,
-	score
+--Retrieve all the customers and sort the results by the highest score first 
+
+SELECT *
 FROM customers
-WHERE country = 'Germany'
+ORDER BY score DESC
 
 
