@@ -1,10 +1,10 @@
+--find the total score and total number of customers for each country
+
 USE MyDatabase
 
---find the total score by country and first_name
 SELECT
 country,
-first_name,
-SUM(score) AS total_score
+SUM(score) AS total_score,
+COUNT(id) AS total_customers
 FROM customers
-GROUP BY country, first_name
-
+GROUP BY country
