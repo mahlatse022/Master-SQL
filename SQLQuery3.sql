@@ -1,6 +1,6 @@
---Return unique list of all countries
+--retrieve only 3 customers
 
 USE MyDatabase
 
-SELECT DISTINCT country
+SELECT TOP 3 *
 FROM customers
