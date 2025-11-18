@@ -1,8 +1,6 @@
---get the two most recent orders
-
 USE MyDatabase
 
-SELECT TOP 2 *
-FROM orders
-ORDER BY order_date DESC
+SELECT 
+first_name, country, score, score+10 AS 'score + 10'
+FROM customers
 
