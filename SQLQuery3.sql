@@ -1,8 +1,9 @@
---add a new column called email to the persons table
+--remove the column phone from the table persons
 
 USE MyDatabase
 
 
 ALTER TABLE persons
-ADD email VARCHAR(50) NOT NULL
+DROP COLUMN  phone
 
+SELECT * FROM persons
