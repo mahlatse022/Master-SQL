@@ -1,9 +1,5 @@
---remove the column phone from the table persons
+--delete the table persons from the database
 
 USE MyDatabase
 
-
-ALTER TABLE persons
-DROP COLUMN  phone
-
-SELECT * FROM persons
+DROP TABLE persons
